@@ -13,6 +13,10 @@ Abre [VM8 Studio](https://github.com/IcaroRamosDM/virtual-8bit-microcontroller),
 
 `1010 0101` tiene cuatro unos. Al poner a cero el bit de la derecha quedan tres en `1010 0100`. El resultado cambia de `0x04` a `0x03`. En el ordenador, abre **Flowchart** y sigue el salto `JNZ`. El bucle sigue examinando los ocho bits.
 
+El bucle pasa ocho veces por `JNZ`. El procesador vuelve al inicio siete veces y sale una vez. ¿Dónde se ven ambas cifras?
+
+![Popcount en VM8 Studio, entrada 0xA5, salida 0x04, siete saltos y una salida del bucle](assets/vm8-popcount.png)
+
 </details>
 
 ### De la instrucción al banco de pruebas

@@ -13,6 +13,10 @@ Abra o [VM8 Studio](https://github.com/IcaroRamosDM/virtual-8bit-microcontroller
 
 `1010 0101` tem quatro bits em 1. Ao zerar o bit da direita, sobram três em `1010 0100`. A saída muda de `0x04` para `0x03`. No computador, abra **Flowchart** e siga o desvio `JNZ`. O laço continua examinando os oito bits.
 
+O laço passa oito vezes por `JNZ`. Em sete delas, o processador volta ao início do laço. Na última, ele sai. Onde aparecem essas duas contagens?
+
+![Popcount no VM8 Studio, entrada 0xA5, saída 0x04, sete retornos e uma saída do laço](assets/vm8-popcount.png)
+
 </details>
 
 ### Da instrução à bancada

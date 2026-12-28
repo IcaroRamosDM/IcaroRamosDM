@@ -13,6 +13,10 @@ Open [VM8 Studio](https://github.com/IcaroRamosDM/virtual-8bit-microcontroller),
 
 `1010 0101` has four ones. Clearing the least significant bit gives `1010 0100`, with three. The result changes from `0x04` to `0x03`. On the desktop, open **Flowchart** and follow the `JNZ` branch. The loop still checks all eight bits.
 
+The loop runs eight times. At `JNZ` the processor jumps back seven times and exits once. Can you find those two counts in the diagram?
+
+![Popcount in VM8 Studio, 0xA5 in, 0x04 out, seven jumps and one exit](assets/vm8-popcount.png)
+
 </details>
 
 ### From an instruction to a test bench
