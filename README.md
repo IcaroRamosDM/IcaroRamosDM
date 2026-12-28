@@ -1,6 +1,6 @@
-[![Ícaro Ramos — Electronics Engineer. Hardware, firmware and verification. Eight traces encode the byte 0xA5 on a virtual VM8 processor.](assets/board.svg)](#vm8-instruction-trace)
+[![Ícaro Ramos — Electronics Engineer. Hardware, firmware and verification. Eight traces encode the byte 0xA5 on a virtual VM8 processor.](assets/board.svg)](#user-content-vm8-instruction-trace)
 
-[LinkedIn](https://www.linkedin.com/in/icaro-ramos-r/) · [Email](mailto:icaroelt@gmail.com) · [Processor design and verification](https://github.com/IcaroRamosDM/riscv32-simulator/blob/main/docs/RISCV_UART_PROJECT.md) · [Selected projects](#selected-projects)
+[LinkedIn](https://www.linkedin.com/in/icaro-ramos-r/) · [Email](mailto:icaroelt@gmail.com) · [Processor design and verification](https://github.com/IcaroRamosDM/riscv32-simulator/blob/main/docs/RISCV_UART_PROJECT.md) · [Selected projects](#user-content-selected-projects)
 
 I’m an electronics engineer at **Axtor** in Brazil. I design measurement instruments and diagnostic boards, from schematics and PCB layout through bench validation. I write **C** software for data acquisition, calibration and automated board testing.
 
