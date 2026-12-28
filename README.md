@@ -2,7 +2,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/icaro-ramos-r/) · [Email](mailto:icaroelt@gmail.com) · [Processor design and verification](https://github.com/IcaroRamosDM/riscv32-simulator/blob/main/docs/RISCV_UART_PROJECT.md) · [Selected projects](#user-content-selected-projects)
 
-I’m an electronics engineer at **Axtor** in Brazil. I design measurement instruments and diagnostic boards, from schematics and PCB layout through bench validation. I write **C** software for data acquisition, calibration and automated board testing.
+I’m an electronics engineer in Brazil. I design measurement instruments and diagnostic boards, from schematics and PCB layout through bench validation. I write **C** software for data acquisition, calibration and automated board testing.
 
 ### Hardware and instrumentation
 
